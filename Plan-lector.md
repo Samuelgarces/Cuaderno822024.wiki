@@ -1,4 +1,4 @@
-Plan lector 
+
 Crónica de una muerte anunciada 
 
 
