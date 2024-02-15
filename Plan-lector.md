@@ -5,8 +5,8 @@ Crónica de una muerte anunciada
 
 **06-02-2024
 
-Escribir lo q lei
+"Me agarro toda la panocha",me dijo divina flor."Era lo que hacía siempre cuando me encontraba sola por los rincones de la casa,pero aquel día no sentí el susto de siempre sino unas ganas horribles de llorar".Se aparto para dejarlo salir,y atravez de la puerta entreabierta vio  los almendros de la plaza,nevados por el resplandor del amanecer,pero no tuvo valor para ver nada mas
 
 **12-02-2024
 
-Escribir lo q lei
+Jaime corrió detrás de ella sin saber q pasaba ni oa donde Iban,y se agarro de su mano"hiba hablando sola" me dijo Jaime."hombre de mala ley,decía en voz baja,animales de mierda q no son capaces de hacer nada quedo sean desgracias"
