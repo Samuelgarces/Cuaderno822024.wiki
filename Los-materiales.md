@@ -1,3 +1,4 @@
+
 Materiales 
 
 Definición: Atravez de la historia el ser humano ha hido teniendo en cuenta los materiales q vallan teniendo y encontrando a travez del tiempo.Estos materiales aran los que hacían posibles cosas como cazar,hacer ropa,hacer fuego entre otras.
@@ -33,3 +34,8 @@ Edad de Oro denomina la llamada o considerada 'etapa inicial de las edades del h
 El término edad de oro proviene de la mitología griega y fue recogido por primera vez por el poeta griego Hesíodo. Se refiere al mito respecto a una etapa inicial de las edades del hombre en la que este habría vivido en un estado ideal o utopía, cuando la humanidad era (según se cree) pura e inmortal
 
 En esta 'edad del silicio', la literatura y el arte se inclinan hacia lo lúdico antes que a lo existencial. Cada vez hay más narcisismo, mera diversión y superficialidad comercial. La alta cultura cede terreno a la industria cultural. Así se impone la nadería que busca ante todo la rentabilidad económica.
+
+![Screenshot_20240215_144705_Samsung Notes](https://github.com/Samuelgarces/Cuaderno822024/assets/158089373/04a7ed1d-6ded-4774-b638-f692adf5fc05)
+
+
+
