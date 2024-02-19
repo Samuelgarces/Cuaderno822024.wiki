@@ -17,5 +17,19 @@ Edades antiguas##
 -edad de oro
 -edad del cilicio 
 
-![Screenshot_20240215_144705_Samsung Notes](https://github.com/Samuelgarces/Cuaderno822024/assets/158089373/8b38635f-abdf-4cf8-8ee4-197672cc77d8)
+La Edad de Piedra se refiere a un tiempo en el pasado lejano. Comenzó hace unos 3 millones de años y duró hasta hace unos 40.000 años. Se llama así porque durante ese tiempo nuestros antepasados ​​​​lejanos fabricaron sus herramientas con piedras.
 
+La Edad del Bronce, segunda de las tres etapas de la Edad de los Metales, se desarrolló del año 3300 a.C. al 1200 a.C. En este periodo se descubre la aleación de cobre y estaño y su metalurgia 
+
+
+La Edad del Bronce se caracterizó por: El descubrimiento de la fundición de los metales. La formación de sociedades de alta densidad poblacional. El surgimiento de las primeras organizaciones estatales
+
+La Edad del Cobre es un periodo cultural de enorme dinamismo social y económico que se desarrolla durante aproximadamente un milenio, entre el 3200 y el 2200 a.C. Durante este extenso periodo se producen diferentes innovaciones culturales que suponen un importante desarrollo de la complejidad social
+
+La Edad del Hierro (750 – 100 a.C.) se configura como el último período de la Prehistoria a partir del Sistema de las Tres Edades (piedra, bronce y hierro) de Thomsen (1836). Se define por su tecnología más relevante: los objetos elaborados en hierro.
+
+Edad de Oro denomina la llamada o considerada 'etapa inicial de las edades del hombre en la que vivió en un estado ideal o utopía, cuando la humanidad era pura e inmortal' («entre los escritores de la Antigüedad, 
+
+El término edad de oro proviene de la mitología griega y fue recogido por primera vez por el poeta griego Hesíodo. Se refiere al mito respecto a una etapa inicial de las edades del hombre en la que este habría vivido en un estado ideal o utopía, cuando la humanidad era (según se cree) pura e inmortal
+
+En esta 'edad del silicio', la literatura y el arte se inclinan hacia lo lúdico antes que a lo existencial. Cada vez hay más narcisismo, mera diversión y superficialidad comercial. La alta cultura cede terreno a la industria cultural. Así se impone la nadería que busca ante todo la rentabilidad económica.
