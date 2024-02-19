@@ -10,3 +10,7 @@ Crónica de una muerte anunciada
 **12-02-2024
 
 Jaime corrió detrás de ella sin saber q pasaba ni oa donde Iban,y se agarro de su mano"hiba hablando sola" me dijo Jaime."hombre de mala ley,decía en voz baja,animales de mierda q no son capaces de hacer nada quedo sean desgracias"
+
+**19-2-2024
+
+Eran Cuatro:el padre,la madre y dos hermanas perturbadoras.llegaron en un Ford T con placas oficiales cuya bocina de pato alboroto las calles a las once de la mañana.la madre alberta simónds,una muleta grande de curazao que hablaba el castellano todavía atravesado de papamiento,había sido proclamada en su juventud como las más bellas de las antillas
