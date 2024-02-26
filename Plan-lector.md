@@ -14,3 +14,7 @@ Jaime corrió detrás de ella sin saber q pasaba ni oa donde Iban,y se agarro de
 **19-2-2024
 
 Eran Cuatro:el padre,la madre y dos hermanas perturbadoras.llegaron en un Ford T con placas oficiales cuya bocina de pato alboroto las calles a las once de la mañana.la madre alberta simónds,una muleta grande de curazao que hablaba el castellano todavía atravesado de papamiento,había sido proclamada en su juventud como las más bellas de las antillas
+
+**26-2-2024
+
+Mi madre fue la única que no fue a saludarlo cuando supo quien era."me parecía muy bien que se casara",me dijo."Pero una cosa era eso,y otra muy distinta era darle la mano a un hombre que ordeno dispararle por la esplada a Gerineldo marquez".Desde que asomo por la ventana el automóvil saludando con el sombrero blanco,todos lo reconocieron por la fama de sus retratos.Levaba un traje de lienzo color de trigo,botines de cordoban con los cordones cruzados, y unos espejuelos de oro prendidos con pinzas en la cruz de la nariz y sostenidos con una leonita en el ojal del chaleco.
