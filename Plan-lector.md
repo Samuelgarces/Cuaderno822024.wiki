@@ -5,7 +5,7 @@ Crónica de una muerte anunciada
 
 **06-02-2024
 
-"Me agarro toda la panocha",me dijo divina flor."Era lo que hacía siempre cuando me encontraba sola por los rincones de la casa,pero aquel día no sentí el susto de siempre sino unas ganas horribles de llorar".Se aparto para dejarlo salir,y atravez de la puerta entreabierta vio  los almendros de la plaza,nevados por el resplandor del amanecer,pero no tuvo valor para ver nada mas
+"Me agarro toda la panocha",me dijo divina flor."Era lo que hacía siempre cuando me encontraba sola por los rincones de la casa,pero aquel día no sentí el susto de siempre sino unas ganas horribles de dejarlo salir,y atravez de la puerta entreabierta vio  los alm de la plaza,nevados por el resplandor del amanecer,pero no tuvo valor para ver nada mas
 
 **12-02-2024
 
@@ -21,4 +21,4 @@ Mi madre fue la única que no fue a saludarlo cuando supo quien era."me parecía
 
 **6-4-2024
 
-Todo el mundo se encontraba en desconsuelo debido a la muerte de bayardo San román. En el transcurso del omenaje a bayardo san román, todos entran en llanto, hasta el alcalde se culpa de sí mismo por lo sucedido. todo esto se dio en un eclipse y terminando haci el entierro y omenabe a bayardo san román 
+Le habían ocacionado siete heridas mortales.El hígado estaba casi seccionado por dos perforaciones profundas en la cara interior. ENTRGARON un cuerpo diferente con la mitad del cráneo destrozado y q habida sido destrozado por con la trenpanacion 
