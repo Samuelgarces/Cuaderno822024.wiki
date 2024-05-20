@@ -21,4 +21,8 @@ Mi madre fue la única que no fue a saludarlo cuando supo quien era."me parecía
 
 **6-4-2024
 
-Le habían ocacionado siete heridas mortales.El hígado estaba casi seccionado por dos perforaciones profundas en la cara interior. ENTRGARON un cuerpo diferente con la mitad del cráneo destrozado y q habida sido destrozado por con la trenpanacion 
+Le habían ocacionado siete heridas mortales.El hígado estaba casi perforado  por dos perforaciones profundas en la cara interior. ENTREGARON un cuerpo diferente con la mitad del cráneo destrozado y q habida sido destrozado por con la trenpanacion
+ 
+**20-5 2024
+
+Todo siguió oliendo sa santiago nassar aquel día.lo hermanos vicario lo sintieron en el calabozo donde lo encerró el alcaide mientras se le ocurría que hacer con ellos." Por más que me regresaban con jabón y estropajo no podía quitarme el olor".
