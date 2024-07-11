@@ -1,4 +1,4 @@
-El foramto DIN
+1) El foramto DIN
 
 
 El formato DIN en el campo del dibujo técnico se refiere a la serie de normas establecidas por el Instituto Alemán de Normalización (Deutsches Institut für Normung) que regulan los tamaños de papel estándar utilizados para la realización de planos, diagramas y otros documentos técnicos. Los formatos de papel según la normativa DIN son conocidos como la serie DIN A y se caracterizan por tener proporciones específicas y dimensiones normalizadas.
@@ -7,7 +7,7 @@ Los formatos más comunes dentro de la serie DIN A son, por ejemplo, el DIN A0, 
 
 La utilización de los formatos DIN en el campo del dibujo técnico permite una mayor organización, intercambiabilidad y compatibilidad entre los diferentes documentos generados por distintos profesionales. Además, al seguir estas normas, se garantiza una presentación clara y ordenada de la información técnica, facilitando la comprensión y comunicación efectiva en proyectos de ingeniería, arquitectura y otras disciplinas.
 
-El formato DIN A0
+2) El formato DIN A0
 
 
 El formato DIN A0 es una de las dimensiones estándar de papel dentro de la serie DIN A establecida por el Instituto Alemán de Normalización. El DIN A0 es el formato más grande dentro de esta serie y se caracteriza por tener unas dimensiones de 841 x 1189 milímetros.
@@ -16,7 +16,7 @@ El DIN A0 se utiliza comúnmente en el campo del dibujo técnico, la impresión 
 
 La estandarización del formato DIN A0 facilita la comunicación entre profesionales, la interoperabilidad de documentos y la organización eficiente de proyectos que requieren presentaciones visuales detalladas. Además, el uso del DIN A0 contribuye a la reducción de costos al estandarizar los tamaños de papel y optimizar los procesos de impresión y reproducción de documentos técnicos.
 
-El formato DIN A1
+- El formato DIN A1
 
 
 El formato DIN A1 es otro de los tamaños estándar de papel dentro de la serie DIN A establecida por el Instituto Alemán de Normalización. El DIN A1 se caracteriza por tener unas dimensiones de 594 x 841 milímetros, siendo más pequeño que el DIN A0 pero aún así ofreciendo un espacio considerable para la representación de información detallada en documentos técnicos.
@@ -25,7 +25,7 @@ Al igual que el DIN A0, el formato DIN A1 es ampliamente utilizado en el campo d
 
 La estandarización del formato DIN A1 facilita la organización, intercambio y almacenamiento de documentos técnicos, garantizando una presentación coherente y ordenada de la información visual. Al seguir estas normas, se promueve la eficiencia en la comunicación entre profesionales y se asegura la compatibilidad entre diferentes documentos generados en distintos contextos.
 
-El formato DIN A2
+- El formato DIN A2
 
 
 El formato DIN A2 es otro de los tamaños estándar de papel dentro de la serie DIN A establecida por el Instituto Alemán de Normalización. El DIN A2 se caracteriza por tener unas dimensiones de 420 x 594 milímetros, siendo más pequeño que el DIN A1 y el DIN A0, pero aún así ofreciendo un espacio adecuado para la representación de información detallada en documentos técnicos.
@@ -34,39 +34,50 @@ Al igual que los otros formatos de la serie DIN A, el DIN A2 es ampliamente util
 
 La estandarización del formato DIN A2 facilita la organización, intercambio y visualización de documentos técnicos, asegurando una presentación coherente y ordenada de la información gráfica. Al seguir estas normas, se promueve la eficiencia en la comunicación entre profesionales y se garantiza la compatibilidad entre diferentes documentos generados en distintos contextos.
 
+3)Las normas ISO
 
-El formato UNE
+
+Las normas ISO son un conjunto de estándares internacionales desarrollados por la Organización Internacional de Normalización (ISO, por sus siglas en inglés) con el objetivo de establecer criterios técnicos y de calidad para productos, servicios y sistemas en diversas industrias y sectores a nivel mundial.
+
+Estas normas son elaboradas por comités técnicos conformados por expertos de diferentes países que trabajan en conjunto para definir requisitos, especificaciones, directrices o características que deben cumplir productos, procesos o servicios para asegurar su calidad, seguridad, eficiencia y compatibilidad a nivel global.
+
+Las normas ISO abarcan una amplia variedad de áreas, como la gestión de la calidad (ISO 9001), la gestión ambiental (ISO 14001), la seguridad alimentaria (ISO 22000), la seguridad de la información (ISO 27001), entre muchas otras. Al cumplir con estas normas, las organizaciones pueden demostrar su compromiso con la excelencia, mejorar sus procesos internos, aumentar la satisfacción del cliente y acceder a nuevos mercados al cumplir con requisitos internacionales reconocidos.
+
+En resumen, las normas ISO sirven para estandarizar prácticas, procesos y productos a nivel mundial, facilitando el comercio internacional, promoviendo la innovación y la mejora continua, y garantizando la seguridad y calidad en diferentes ámbitos de la actividad humana.
+
+
+4) El formato UNE
 
 Dentro del campo de la tecnología, el formato UNE se refiere a las normas técnicas desarrolladas por la Asociación Española de Normalización para regular y estandarizar diferentes aspectos relacionados con productos, procesos y servicios tecnológicos. Estas normas proporcionan pautas y requisitos que deben cumplir los productos tecnológicos para garantizar su calidad, seguridad y compatibilidad.
 
 Por ejemplo, en el ámbito de la tecnología de la información y comunicación, las normas UNE pueden abarcar desde especificaciones para cables de red hasta protocolos de seguridad informática. En resumen, el formato UNE en tecnología sirve como una guía para asegurar que los productos y servicios tecnológicos cumplan con unos estándares de calidad y sean interoperables con otros sistemas.
 
 
-EL formato UNI
+5) EL formato UNI
 
 el formato UNI se refiere a las normas establecidas por la Organización Internacional de Normalización (ISO) para los tamaños de papel estándar. El formato UNI se basa en la serie A de tamaños de papel, que incluye dimensiones como A0, A1, A2, A3, etc.
 
 Estos tamaños de papel normalizados facilitan la consistencia y compatibilidad en la impresión y presentación de dibujos técnicos, planos arquitectónicos, ilustraciones y otros trabajos visuales. Al seguir el formato UNI, los diseñadores y artistas pueden asegurarse de que sus creaciones se ajusten a dimensiones comunes y sean fáciles de manejar y almacenar.
 
-Formato incontec 
+6)Formato incontec 
 
 Las normas Icontec, conocidas también como NTC 1486, son un conjunto de reglas que tienen por objetivo presentar los parámetros necesarios para establecer un único criterio de presentar proyectos. De manera tal que la investigación pueda ser comprendida fácilmente por todos los lectores.
 
-La rotulacion en el dibujo técnico 
+7)La rotulacion en el dibujo técnico 
 
 
 La rotulación en el dibujo técnico es el proceso de etiquetar y anotar adecuadamente los elementos de un dibujo para proporcionar información clara y precisa sobre ellos. Esto incluye la identificación de líneas, dimensiones, símbolos, notas y cualquier otro detalle relevante que sea necesario para comprender el dibujo de manera completa.
 
 La rotulación en el dibujo técnico es fundamental para la comunicación efectiva de ideas y conceptos entre diseñadores, ingenieros, arquitectos y otros profesionales que utilizan este tipo de dibujos. Al etiquetar correctamente cada elemento con información como medidas, materiales, tolerancias, números de parte, etc., se garantiza que todos los implicados puedan interpretar el dibujo de la misma manera y llevar a cabo sus tareas con precisión.
 
-La acotación 
+8) La acotación 
 
 
 La acotación en el campo del dibujo es un proceso fundamental que consiste en añadir dimensiones precisas a un dibujo técnico para especificar las distancias, tamaños y ángulos de los elementos representados. Estas dimensiones se expresan de manera clara y legible utilizando líneas, cifras, símbolos y notas que indican las medidas exactas de cada parte del dibujo.
 
 La acotación es esencial en el dibujo técnico porque proporciona la información necesaria para la fabricación, construcción o reproducción precisa del objeto o estructura representada en el dibujo. Permite a los ingenieros, arquitectos y otros profesionales interpretar con precisión las especificaciones del diseño y llevar a cabo su trabajo de acuerdo con los requerimientos establecidos.
 
-Las escalas en el dibujo técnico 
+9) Las escalas en el dibujo técnico 
 
 
 En el dibujo técnico, las escalas son relaciones matemáticas que se utilizan para representar objetos, estructuras o planos en un tamaño reducido en comparación con su tamaño real. Las escalas permiten dibujar elementos a diferentes tamaños sin perder proporciones y facilitan la comprensión y comunicación de dimensiones y detalles de un diseño.
@@ -75,7 +86,7 @@ Por ejemplo, una escala común en el dibujo arquitectónico es 1:100, lo que sig
 
 Las escalas son esenciales en el dibujo técnico para garantizar la precisión y claridad en la representación de diseños y planos. 
 
-La símbologia eléctrica 
+10) La símbologia eléctrica 
 
 
 La simbología eléctrica es un conjunto de símbolos gráficos estandarizados que se utilizan en los diagramas eléctricos para representar componentes, dispositivos y conexiones en un sistema eléctrico. Estos símbolos permiten comunicar de manera clara y concisa la configuración y funcionamiento de un circuito eléctrico sin necesidad de detallar físicamente cada componente.
