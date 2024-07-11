@@ -7,6 +7,9 @@ Los formatos más comunes dentro de la serie DIN A son, por ejemplo, el DIN A0, 
 
 La utilización de los formatos DIN en el campo del dibujo técnico permite una mayor organización, intercambiabilidad y compatibilidad entre los diferentes documentos generados por distintos profesionales. Además, al seguir estas normas, se garantiza una presentación clara y ordenada de la información técnica, facilitando la comprensión y comunicación efectiva en proyectos de ingeniería, arquitectura y otras disciplinas.
 
+![image](https://github.com/Samuelgarces/Cuaderno822024/assets/158089373/bc160504-4d7d-47b2-aab3-012b2c1e9794)
+
+
 2) El formato DIN A0
 
 
