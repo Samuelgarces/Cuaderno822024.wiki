@@ -11,4 +11,6 @@ el formato UNI se refiere a las normas establecidas por la Organización Interna
 
 Estos tamaños de papel normalizados facilitan la consistencia y compatibilidad en la impresión y presentación de dibujos técnicos, planos arquitectónicos, ilustraciones y otros trabajos visuales. Al seguir el formato UNI, los diseñadores y artistas pueden asegurarse de que sus creaciones se ajusten a dimensiones comunes y sean fáciles de manejar y almacenar.
 
+Formato incontec 
 
+Las normas Icontec, conocidas también como NTC 1486, son un conjunto de reglas que tienen por objetivo presentar los parámetros necesarios para establecer un único criterio de presentar proyectos. De manera tal que la investigación pueda ser comprendida fácilmente por todos los lectores.
