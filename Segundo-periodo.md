@@ -57,6 +57,7 @@ Dentro del campo de la tecnología, el formato UNE se refiere a las normas técn
 
 Por ejemplo, en el ámbito de la tecnología de la información y comunicación, las normas UNE pueden abarcar desde especificaciones para cables de red hasta protocolos de seguridad informática. En resumen, el formato UNE en tecnología sirve como una guía para asegurar que los productos y servicios tecnológicos cumplan con unos estándares de calidad y sean interoperables con otros sistemas.
 
+![image](https://github.com/Samuelgarces/Cuaderno822024/assets/158089373/f1c71299-0bb7-48d3-8711-d0c4f298c0d5)
 
 5) EL formato UNI
 
