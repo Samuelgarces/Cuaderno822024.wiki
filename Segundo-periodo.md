@@ -94,3 +94,5 @@ La simbología eléctrica es un conjunto de símbolos gráficos estandarizados q
 En los diagramas eléctricos, cada símbolo representa un elemento específico como una batería, una resistencia, un interruptor, un motor, entre otros. Estos símbolos se combinan y conectan mediante líneas que representan los cables o conexiones eléctricas para mostrar cómo interactúan los componentes dentro del circuito.
 
 La simbología eléctrica es fundamental para el diseño, la instalación, el mantenimiento y la reparación de sistemas eléctricos en una amplia variedad de aplicaciones, desde circuitos simples hasta redes eléctricas complejas. 
+
+![image](https://github.com/Samuelgarces/Cuaderno822024/assets/158089373/5d89f175-b810-4d6d-ac8c-106d04fc69cf)
