@@ -28,3 +28,12 @@ La acotación
 La acotación en el campo del dibujo es un proceso fundamental que consiste en añadir dimensiones precisas a un dibujo técnico para especificar las distancias, tamaños y ángulos de los elementos representados. Estas dimensiones se expresan de manera clara y legible utilizando líneas, cifras, símbolos y notas que indican las medidas exactas de cada parte del dibujo.
 
 La acotación es esencial en el dibujo técnico porque proporciona la información necesaria para la fabricación, construcción o reproducción precisa del objeto o estructura representada en el dibujo. Permite a los ingenieros, arquitectos y otros profesionales interpretar con precisión las especificaciones del diseño y llevar a cabo su trabajo de acuerdo con los requerimientos establecidos.
+
+Las escalas en el dibujo técnico 
+
+
+En el dibujo técnico, las escalas son relaciones matemáticas que se utilizan para representar objetos, estructuras o planos en un tamaño reducido en comparación con su tamaño real. Las escalas permiten dibujar elementos a diferentes tamaños sin perder proporciones y facilitan la comprensión y comunicación de dimensiones y detalles de un diseño.
+
+Por ejemplo, una escala común en el dibujo arquitectónico es 1:100, lo que significa que cada unidad de medida en el dibujo representa 100 unidades reales. De esta manera, se puede reducir un edificio completo a una fracción de su tamaño real manteniendo las proporciones correctas. Otras escalas comunes incluyen 1:50, 1:20, entre otras, dependiendo del nivel de detalle y tamaño del objeto a representar.
+
+Las escalas son esenciales en el dibujo técnico para garantizar la precisión y claridad en la representación de diseños y planos. 
