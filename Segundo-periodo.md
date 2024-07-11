@@ -1,4 +1,4 @@
-1) El foramto DIN
+1) El formato DIN
 
 
 El formato DIN en el campo del dibujo técnico se refiere a la serie de normas establecidas por el Instituto Alemán de Normalización (Deutsches Institut für Normung) que regulan los tamaños de papel estándar utilizados para la realización de planos, diagramas y otros documentos técnicos. Los formatos de papel según la normativa DIN son conocidos como la serie DIN A y se caracterizan por tener proporciones específicas y dimensiones normalizadas.
