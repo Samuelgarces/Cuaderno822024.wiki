@@ -97,6 +97,9 @@ Por ejemplo, una escala común en el dibujo arquitectónico es 1:100, lo que sig
 
 Las escalas son esenciales en el dibujo técnico para garantizar la precisión y claridad en la representación de diseños y planos. 
 
+
+![image](https://github.com/Samuelgarces/Cuaderno822024/assets/158089373/e3a0fd6a-5eae-4aba-9a33-145d0274d6ae)
+
 10) La símbologia eléctrica 
 
 
