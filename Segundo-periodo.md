@@ -79,6 +79,8 @@ La rotulación en el dibujo técnico es el proceso de etiquetar y anotar adecuad
 
 La rotulación en el dibujo técnico es fundamental para la comunicación efectiva de ideas y conceptos entre diseñadores, ingenieros, arquitectos y otros profesionales que utilizan este tipo de dibujos. Al etiquetar correctamente cada elemento con información como medidas, materiales, tolerancias, números de parte, etc., se garantiza que todos los implicados puedan interpretar el dibujo de la misma manera y llevar a cabo sus tareas con precisión.
 
+![image](https://github.com/Samuelgarces/Cuaderno822024/assets/158089373/58972afb-4a96-4c42-9ccc-de21f3124d52)
+
 8) La acotación 
 
 
