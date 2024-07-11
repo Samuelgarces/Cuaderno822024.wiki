@@ -1,3 +1,13 @@
+El foramto DIN
+
+
+El formato DIN en el campo del dibujo técnico se refiere a la serie de normas establecidas por el Instituto Alemán de Normalización (Deutsches Institut für Normung) que regulan los tamaños de papel estándar utilizados para la realización de planos, diagramas y otros documentos técnicos. Los formatos de papel según la normativa DIN son conocidos como la serie DIN A y se caracterizan por tener proporciones específicas y dimensiones normalizadas.
+
+Los formatos más comunes dentro de la serie DIN A son, por ejemplo, el DIN A0, DIN A1, DIN A2, DIN A3, DIN A4, entre otros. Cada formato tiene unas dimensiones específicas y una relación de aspecto que facilita la visualización, impresión y almacenamiento de los documentos técnicos de manera estandarizada.
+
+La utilización de los formatos DIN en el campo del dibujo técnico permite una mayor organización, intercambiabilidad y compatibilidad entre los diferentes documentos generados por distintos profesionales. Además, al seguir estas normas, se garantiza una presentación clara y ordenada de la información técnica, facilitando la comprensión y comunicación efectiva en proyectos de ingeniería, arquitectura y otras disciplinas.
+
+
 El formato UNE
 
 Dentro del campo de la tecnología, el formato UNE se refiere a las normas técnicas desarrolladas por la Asociación Española de Normalización para regular y estandarizar diferentes aspectos relacionados con productos, procesos y servicios tecnológicos. Estas normas proporcionan pautas y requisitos que deben cumplir los productos tecnológicos para garantizar su calidad, seguridad y compatibilidad.
