@@ -16,6 +16,16 @@ El DIN A0 se utiliza comúnmente en el campo del dibujo técnico, la impresión 
 
 La estandarización del formato DIN A0 facilita la comunicación entre profesionales, la interoperabilidad de documentos y la organización eficiente de proyectos que requieren presentaciones visuales detalladas. Además, el uso del DIN A0 contribuye a la reducción de costos al estandarizar los tamaños de papel y optimizar los procesos de impresión y reproducción de documentos técnicos.
 
+El formato DIN A1
+
+
+El formato DIN A1 es otro de los tamaños estándar de papel dentro de la serie DIN A establecida por el Instituto Alemán de Normalización. El DIN A1 se caracteriza por tener unas dimensiones de 594 x 841 milímetros, siendo más pequeño que el DIN A0 pero aún así ofreciendo un espacio considerable para la representación de información detallada en documentos técnicos.
+
+Al igual que el DIN A0, el formato DIN A1 es ampliamente utilizado en el campo del dibujo técnico, la impresión de planos arquitectónicos, carteles, mapas y otros materiales que requieren un tamaño de papel adecuado para presentar diseños a escala y con claridad visual. El DIN A1 es una opción popular para proyectos que necesitan un espacio intermedio entre el gran formato del DIN A0 y tamaños más pequeños como el DIN A2 o el DIN A3.
+
+La estandarización del formato DIN A1 facilita la organización, intercambio y almacenamiento de documentos técnicos, garantizando una presentación coherente y ordenada de la información visual. Al seguir estas normas, se promueve la eficiencia en la comunicación entre profesionales y se asegura la compatibilidad entre diferentes documentos generados en distintos contextos.
+
+
 El formato UNE
 
 Dentro del campo de la tecnología, el formato UNE se refiere a las normas técnicas desarrolladas por la Asociación Española de Normalización para regular y estandarizar diferentes aspectos relacionados con productos, procesos y servicios tecnológicos. Estas normas proporcionan pautas y requisitos que deben cumplir los productos tecnológicos para garantizar su calidad, seguridad y compatibilidad.
