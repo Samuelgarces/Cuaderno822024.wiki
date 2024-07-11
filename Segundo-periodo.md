@@ -48,6 +48,8 @@ Las normas ISO abarcan una amplia variedad de áreas, como la gestión de la cal
 
 En resumen, las normas ISO sirven para estandarizar prácticas, procesos y productos a nivel mundial, facilitando el comercio internacional, promoviendo la innovación y la mejora continua, y garantizando la seguridad y calidad en diferentes ámbitos de la actividad humana.
 
+![image](https://github.com/Samuelgarces/Cuaderno822024/assets/158089373/4524a444-0ec6-4bdd-8a44-0d5d642c025a)
+
 
 4) El formato UNE
 
