@@ -25,6 +25,15 @@ Al igual que el DIN A0, el formato DIN A1 es ampliamente utilizado en el campo d
 
 La estandarización del formato DIN A1 facilita la organización, intercambio y almacenamiento de documentos técnicos, garantizando una presentación coherente y ordenada de la información visual. Al seguir estas normas, se promueve la eficiencia en la comunicación entre profesionales y se asegura la compatibilidad entre diferentes documentos generados en distintos contextos.
 
+El formato DIN A2
+
+
+El formato DIN A2 es otro de los tamaños estándar de papel dentro de la serie DIN A establecida por el Instituto Alemán de Normalización. El DIN A2 se caracteriza por tener unas dimensiones de 420 x 594 milímetros, siendo más pequeño que el DIN A1 y el DIN A0, pero aún así ofreciendo un espacio adecuado para la representación de información detallada en documentos técnicos.
+
+Al igual que los otros formatos de la serie DIN A, el DIN A2 es ampliamente utilizado en el campo del dibujo técnico, la impresión de planos arquitectónicos, carteles, ilustraciones y otros materiales visuales que requieren un tamaño de papel estándar para presentar diseños a escala y con claridad visual. El DIN A2 es una opción popular para proyectos que no necesitan un gran formato como el DIN A0 o el DIN A1, pero que aún así requieren espacio suficiente para representaciones detalladas.
+
+La estandarización del formato DIN A2 facilita la organización, intercambio y visualización de documentos técnicos, asegurando una presentación coherente y ordenada de la información gráfica. Al seguir estas normas, se promueve la eficiencia en la comunicación entre profesionales y se garantiza la compatibilidad entre diferentes documentos generados en distintos contextos.
+
 
 El formato UNE
 
