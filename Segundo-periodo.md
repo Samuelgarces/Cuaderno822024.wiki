@@ -69,6 +69,9 @@ Estos tamaños de papel normalizados facilitan la consistencia y compatibilidad 
 
 Las normas Icontec, conocidas también como NTC 1486, son un conjunto de reglas que tienen por objetivo presentar los parámetros necesarios para establecer un único criterio de presentar proyectos. De manera tal que la investigación pueda ser comprendida fácilmente por todos los lectores.
 
+![image](https://github.com/Samuelgarces/Cuaderno822024/assets/158089373/20b2e81b-a078-48a9-ba76-e3ed6706243d)
+
+
 7)La rotulacion en el dibujo técnico 
 
 
