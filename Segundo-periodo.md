@@ -37,3 +37,12 @@ En el dibujo técnico, las escalas son relaciones matemáticas que se utilizan p
 Por ejemplo, una escala común en el dibujo arquitectónico es 1:100, lo que significa que cada unidad de medida en el dibujo representa 100 unidades reales. De esta manera, se puede reducir un edificio completo a una fracción de su tamaño real manteniendo las proporciones correctas. Otras escalas comunes incluyen 1:50, 1:20, entre otras, dependiendo del nivel de detalle y tamaño del objeto a representar.
 
 Las escalas son esenciales en el dibujo técnico para garantizar la precisión y claridad en la representación de diseños y planos. 
+
+La símbologia eléctrica 
+
+
+La simbología eléctrica es un conjunto de símbolos gráficos estandarizados que se utilizan en los diagramas eléctricos para representar componentes, dispositivos y conexiones en un sistema eléctrico. Estos símbolos permiten comunicar de manera clara y concisa la configuración y funcionamiento de un circuito eléctrico sin necesidad de detallar físicamente cada componente.
+
+En los diagramas eléctricos, cada símbolo representa un elemento específico como una batería, una resistencia, un interruptor, un motor, entre otros. Estos símbolos se combinan y conectan mediante líneas que representan los cables o conexiones eléctricas para mostrar cómo interactúan los componentes dentro del circuito.
+
+La simbología eléctrica es fundamental para el diseño, la instalación, el mantenimiento y la reparación de sistemas eléctricos en una amplia variedad de aplicaciones, desde circuitos simples hasta redes eléctricas complejas. 
