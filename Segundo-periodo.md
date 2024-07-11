@@ -14,3 +14,11 @@ Estos tamaños de papel normalizados facilitan la consistencia y compatibilidad 
 Formato incontec 
 
 Las normas Icontec, conocidas también como NTC 1486, son un conjunto de reglas que tienen por objetivo presentar los parámetros necesarios para establecer un único criterio de presentar proyectos. De manera tal que la investigación pueda ser comprendida fácilmente por todos los lectores.
+
+La rotulacion en el dibujo técnico 
+
+
+La rotulación en el dibujo técnico es el proceso de etiquetar y anotar adecuadamente los elementos de un dibujo para proporcionar información clara y precisa sobre ellos. Esto incluye la identificación de líneas, dimensiones, símbolos, notas y cualquier otro detalle relevante que sea necesario para comprender el dibujo de manera completa.
+
+La rotulación en el dibujo técnico es fundamental para la comunicación efectiva de ideas y conceptos entre diseñadores, ingenieros, arquitectos y otros profesionales que utilizan este tipo de dibujos. Al etiquetar correctamente cada elemento con información como medidas, materiales, tolerancias, números de parte, etc., se garantiza que todos los implicados puedan interpretar el dibujo de la misma manera y llevar a cabo sus tareas con precisión.
+
