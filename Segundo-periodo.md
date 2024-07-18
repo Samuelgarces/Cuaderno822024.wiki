@@ -110,3 +110,20 @@ En los diagramas eléctricos, cada símbolo representa un elemento específico c
 La simbología eléctrica es fundamental para el diseño, la instalación, el mantenimiento y la reparación de sistemas eléctricos en una amplia variedad de aplicaciones, desde circuitos simples hasta redes eléctricas complejas. 
 
 ![image](https://github.com/Samuelgarces/Cuaderno822024/assets/158089373/5d89f175-b810-4d6d-ac8c-106d04fc69cf)
+
+
+18 de julio 
+
+DEFINICIÓN DE ENERGIA 
+
+
+La energia es la capacidad de una fuerza de generar una acción a un trabajo.El terminó proviene del vocablo energeia que significa "actividad",y se usa en diversas áreas del conocimiento como son la física y la química.toda fuerza que realiza un trabajo sobre un objeto provocará un cambio de energía en él.
+
+
+       HISTORIA DE LA ENERGIA 
+
+Surgió de la idea de la vis viva (fuerza viva), se define como el producto de la masa de un objeto y su velocidad al cuadrado. 
+
+        COMO SURGE LA ENERGIA 
+
+EXisten dos formas de obtener electricidad o energía, a partir de fuentes de energía primaria renovables,el viento,la radiacion solar,o las mareas y el agua. O partir de fuentes de energía primarias no renovables,el carbón,el gas natural,el petróleo,o la energía nuclear 
