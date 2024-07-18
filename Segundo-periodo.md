@@ -126,4 +126,18 @@ Surgió de la idea de la vis viva (fuerza viva), se define como el producto de l
 
         COMO SURGE LA ENERGIA 
 
-EXisten dos formas de obtener electricidad o energía, a partir de fuentes de energía primaria renovables,el viento,la radiacion solar,o las mareas y el agua. O partir de fuentes de energía primarias no renovables,el carbón,el gas natural,el petróleo,o la energía nuclear 
+EXisten dos formas de obtener electricidad o energía, a partir de fuentes de energía primaria renovables,el viento,la radiacion solar,o las mareas y el agua. O partir de fuentes de energía primarias no renovables,el carbón,el gas natural,el petróleo,o la energía nuclear
+
+
+      ENERGIAS RENOVABLES 
+
+
+Existes diferentes tipos de energía renovables. Partimos de la base de que podemos obtener energía de muchas  maneras, solo hay que transformarla,en este caso en energía eléctrica 
+
+
+     LA ENERGIA EOLICA 
+
+
+La energia eólica utiliza la fuerza del viento para la generación de la electricidad. 
+
+Los molinos de viento se organiza  en parques eólicos situados en lugares donde el viento es mucho mayor 
