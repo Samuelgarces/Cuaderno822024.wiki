@@ -183,3 +183,60 @@ Los automóviles,camiones y motocicletas que funcionan con motores de combustió
 Estos combustibles derivan directamente del petróleo crudos y son responsables de la movilidad en carreteras y autopistas en todo el mundo 
 
 
+Que tipos de elementos funcionan con la energia no renovable del carbón 
+
+La energía no renovable del carbón se utiliza en una variedad de aplicaciones. Aquí hay algunos ejemplos:
+
+1. **Generación de electricidad**: Las plantas de energía de carbón son una de las principales fuentes de electricidad en muchos países. El carbón se quema para calentar agua, producir vapor y accionar turbinas que generan electricidad.
+
+2. **Industria del acero**: El carbón coquizable (o coque) es un componente esencial en la producción de acero. Se utiliza en los altos hornos para reducir el mineral de hierro y producir hierro fundido, que luego se convierte en acero.
+
+3. **Cemento**: El carbón también se utiliza en la producción de cemento. El carbón pulverizado se quema en los hornos de cemento para calentar la materia prima (caliza y arcilla) a temperaturas muy altas, produciendo clinker, el componente principal del cemento.
+
+4. **Industrias químicas**: Algunos productos químicos y derivados, como ciertos plásticos, fertilizantes y productos farmacéuticos, se obtienen del carbón o utilizan carbón en sus procesos de producción.
+
+5. **Calefacción**: Aunque menos común en los países desarrollados, el carbón todavía se usa en algunos lugares para calefacción doméstica e industrial.
+
+6. **Transporte**: Históricamente, el carbón se utilizaba como combustible principal para locomotoras de vapor y barcos de vapor, aunque hoy en día su uso en transporte es muy limitado.
+
+
+Que tipos de elementos funcionan con la energía no renovable del petróleo 
+
+
+La energía no renovable del petróleo se utiliza en una amplia gama de aplicaciones. Aquí hay algunos ejemplos:
+
+1. **Transporte**: El petróleo es la principal fuente de combustible para automóviles, camiones, aviones, barcos y trenes. Los productos derivados del petróleo, como la gasolina, el diésel y el queroseno, son esenciales para el funcionamiento de estos vehículos.
+
+2. **Generación de electricidad**: Aunque en menor medida que el carbón o el gas natural, el petróleo también se utiliza para generar electricidad en algunas plantas de energía. Se quema para calentar agua, producir vapor y accionar turbinas.
+
+3. **Calefacción**: En algunas regiones, el petróleo (principalmente en forma de aceite de calefacción) se utiliza para calentar hogares y edificios.
+
+4. **Industria petroquímica**: El petróleo es una materia prima crucial para la producción de una amplia gama de productos químicos y materiales, incluidos plásticos, fertilizantes, detergentes, caucho sintético, fibras sintéticas y muchos otros.
+
+5. **Lubricantes**: El petróleo se utiliza para fabricar aceites lubricantes que son esenciales para el funcionamiento de maquinaria y motores en diversos sectores industriales.
+
+6. **Asfalto**: El asfalto, derivado del petróleo, se utiliza en la construcción de carreteras, pavimentos y techos.
+
+7. **Productos domésticos**: Muchos productos cotidianos, como cosméticos, medicamentos, tintas y productos de limpieza, contienen derivados del petróleo o utilizan petróleo en su proceso de fabricación.
+
+
+Que tipos de elementos funcionan con la energía no renovable del gas natural 
+
+
+La energía no renovable del gas natural se utiliza en diversas aplicaciones. Aquí hay algunos ejemplos:
+
+1. **Generación de electricidad**: Las plantas de energía de ciclo combinado utilizan gas natural para generar electricidad de manera eficiente. El gas natural se quema para producir vapor, que acciona turbinas generadoras.
+
+2. **Calefacción**: El gas natural se usa ampliamente para calefacción doméstica e industrial. Es común en sistemas de calefacción central y calentadores de agua.
+
+3. **Cocción**: En muchos hogares, el gas natural se utiliza para estufas y hornos de cocina, proporcionando una fuente de calor eficiente y controlable.
+
+4. **Industria**: El gas natural es una fuente importante de energía en la industria. Se utiliza para generar calor en procesos industriales, como en la producción de vidrio, acero, cemento y otros materiales.
+
+5. **Transporte**: El gas natural comprimido (GNC) y el gas natural licuado (GNL) se utilizan como combustibles alternativos para vehículos, incluidos autobuses, camiones y algunos automóviles, debido a su menor emisión de contaminantes en comparación con la gasolina y el diésel.
+
+6. **Producción de productos químicos**: El gas natural es una materia prima clave para la producción de productos químicos y fertilizantes, como el amoníaco y el metanol, que a su vez se utilizan para fabricar una amplia gama de productos.
+
+7. **Climatización**: Además de calefacción, el gas natural también se utiliza en sistemas de climatización para proporcionar refrigeración en edificios residenciales y comerciales mediante unidades de aire acondicionado de absorción.
+
+8. **Generación de hidrógeno**: El gas natural es una fuente primaria para la producción de hidrógeno a través del proceso de reformado con vapor, que se utiliza en diversas aplicaciones industriales y energéticas.
