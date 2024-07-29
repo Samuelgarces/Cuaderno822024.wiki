@@ -180,4 +180,6 @@ Las energía nos renovables son una categoría de recursos energético que se ca
 
 Los automóviles,camiones y motocicletas que funcionan con motores de combustión  interna que utilizan gasolina o gasolio como combustible.
 
-Estos combustibles derivan directamente del petróleo 
+Estos combustibles derivan directamente del petróleo crudos y son responsables de la movilidad en carreteras y autopistas en todo el mundo 
+
+
