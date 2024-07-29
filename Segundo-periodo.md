@@ -153,4 +153,21 @@ BIOMASA
 
 
 La energia biomasa es un tipo de energía alternativa (renovable) que consiste en la combustión de residuos orgánicos de origen animal y vegetal,incluyendo todos los productos biodegradables como hacerrin,cortezas,o todo aquello que pueda incluirse dentro del contenedor de materia orgánica.
-      
+
+   
+    LUNES 29 DE JULIO DEL 2024  
+
+           BIOGAS
+
+De forma similar a la biomasa,el bioga es una alternativa sostenible que se produce con las biodegradacion de materia orgánica atravez de microorganismo, en dispositivos específicos sin oxígeno, está degradación produce un gas combustible que se puede usar para producir energía eléctrica limpia.
+
+
+    ENERGIA MAREOMOTRIZ 
+
+La energia del mar o mareomotriz aprovecha la fuerzas de las mareas o de las olas respectivamente.se refiere a la producción de energía eléctrica gracias a la fuerza y movimientos del mar.
+
+     ENERGÍA GEOTERMICA 
+
+La energia geotermica es aquella que aprovecha las altas temperaturas de yacimientos bajo la 
+superficieterrestre(normalmente volcánicos) para la generación de energía atravez del calor,pues suele encontrarse a 100 o 150 grados celsius
+     
