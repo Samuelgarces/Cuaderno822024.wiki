@@ -171,3 +171,6 @@ La energia del mar o mareomotriz aprovecha la fuerzas de las mareas o de las ola
 La energia geotermica es aquella que aprovecha las altas temperaturas de yacimientos bajo la 
 superficieterrestre(normalmente volcánicos) para la generación de energía atravez del calor,pues suele encontrarse a 100 o 150 grados celsius
      
+   Energía no alternativa(no renovable)
+
+Las energía nos renovables son una categoría de recursos energético que se caracterizan por su naturaleza finita y su agatamiento gradual como el tiempo.estas fuentes de energía se han formado a lo largo de millones de años a partir de procesos geológicos y biológicos, su extracción y quema genera energía almacenada el forma de combustibles fósiles.
