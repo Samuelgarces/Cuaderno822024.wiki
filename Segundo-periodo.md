@@ -174,3 +174,10 @@ superficieterrestre(normalmente volcánicos) para la generación de energía atr
    Energía no alternativa(no renovable)
 
 Las energía nos renovables son una categoría de recursos energético que se caracterizan por su naturaleza finita y su agatamiento gradual como el tiempo.estas fuentes de energía se han formado a lo largo de millones de años a partir de procesos geológicos y biológicos, su extracción y quema genera energía almacenada el forma de combustibles fósiles.
+
+
+  Vehículos de gasolina o gasóleo 
+
+Los automóviles,camiones y motocicletas que funcionan con motores de combustión  interna que utilizan gasolina o gasolio como combustible.
+
+Estos combustibles derivan directamente del petróleo 
