@@ -249,3 +249,8 @@ La energía no renovable del gas natural se utiliza en diversas aplicaciones. Aq
 
 
 Los barcos de carga que transportan mercancía a nivel internacional suelen funcionar con motores diésel que utilizan gasolio,el cual es derivado del petróleo.este Transporte marítimo es esencial para comercio global y la dependencia de combustible fósiles en esta industria es un claro ejemplo de las energías no renovables 
+
+
+      ## aviones ## 
+
+Los aviones comerciales, desde pequeñas aeronaves regionales hasta grandes aviones de pasajeros,utilizan derivados del petróleo como el queroseno de aviación para impulsar sus motores 
