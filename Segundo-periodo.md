@@ -239,4 +239,13 @@ La energía no renovable del gas natural se utiliza en diversas aplicaciones. Aq
 
 7. **Climatización**: Además de calefacción, el gas natural también se utiliza en sistemas de climatización para proporcionar refrigeración en edificios residenciales y comerciales mediante unidades de aire acondicionado de absorción.
 
-8. **Generación de hidrógeno**: El gas natural es una fuente primaria para la producción de hidrógeno a través del proceso de reformado con vapor, que se utiliza en diversas aplicaciones industriales y energéticas.
+8. **Generación de hidrógeno**: El gas natural es una fuente primaria para la producción de hidrógeno a través del proceso de reformado con vapor, que se utiliza en diversas aplicaciones industriales y energética
+
+
+   Jueves 1 de agosto de 2024
+
+
+   Barcos de carga
+
+
+Los barcos de carga que transportan mercancía a nivel internacional suelen funcionar con motores diésel que utilizan gasolio,el cual es derivado del petróleo.este Transporte marítimo es esencial para comercio global 
