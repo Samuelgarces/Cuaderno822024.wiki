@@ -254,3 +254,21 @@ Los barcos de carga que transportan mercancía a nivel internacional suelen func
       ## aviones ## 
 
 Los aviones comerciales, desde pequeñas aeronaves regionales hasta grandes aviones de pasajeros,utilizan derivados del petróleo como el queroseno de aviación para impulsar sus motores 
+
+
+     8 de agosto 
+
+  CENTRALES NUCLEARES 
+
+Las centrales nucleares generan electricidad atravez de reacciones de ficción nuclear controlada. En uranio enriquecido es el combustible utilizado en estos reactores para liberar una gran cantidad de energía en forma de calor,que luego se convierte,en electricidad 
+
+      CALDERAS DE GAS 
+
+En muchas viviendas y edificaciónes comerciales se utilizan las calderas de gas que funcionan con gas natural para proporcionar calefacción y agua caliente 
+ 
+El gas natural es una fuente de energía versátil y limpia en comparación  con otros  combustibles fósiles, y se utilizan apliamente en aplicaciones de calefacción y refrigeración, haci como en la industria y generación de la electricidad 
+
+        CARBON
+
+
+El carbón es una fuente de energía no renovable que se forma a partir de la acumulación de materia  vegetal en el suelo durante millones de años se quema para generar electricidad en centrales térmicas 
