@@ -272,3 +272,16 @@ El gas natural es una fuente de energía versátil y limpia en comparación  con
 
 
 El carbón es una fuente de energía no renovable que se forma a partir de la acumulación de materia  vegetal en el suelo durante millones de años se quema para generar electricidad en centrales térmicas 
+
+Jueves 29 de agosto de 2024
+
+
+        Petróleo 
+
+EL petróleo crudo es uno de los combustibles fósiles más ampliamente utilizados en el mundo.algunos ejemplos de sus aplicaciones van desde el transporte, la generación  de electricidad,la calefacción, hasta la producción de productos químicos  y plásticos. Los derivados del petróleo incluyen gasolina, deiseel, queroseno y gasóleo.
+
+        GAS NATURARAL 
+
+El gas natural es una mezcla de hidrocarburos gaseosos, principalmente metano.se utiliza ampliamsnte en aplicaciones de calefacción, generación de electricidad y como combustible para vehículos.
+
+Ah menudo se considera una fuente de energía más limpia En comparación con el petróleo 
