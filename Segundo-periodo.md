@@ -285,3 +285,186 @@ EL petróleo crudo es uno de los combustibles fósiles más ampliamente utilizad
 El gas natural es una mezcla de hidrocarburos gaseosos, principalmente metano.se utiliza ampliamsnte en aplicaciones de calefacción, generación de electricidad y como combustible para vehículos.
 
 Ah menudo se considera una fuente de energía más limpia En comparación con el petróleo 
+
+
+       2 de septiembre del 2024
+
+
+ Materiales conductores y aislantes 
+
+
+Un materia conductor es aquel que ofrece pocs resistencia al movimiento de una carga eléctrica. Sus átomos de caracterizan por tener pocos electrones en su capa de valencia, por lo q no se nesesita mucha energía para que estos salten de un átomo a otro. 
+
+Los materiales conductores incluyen metales,electrolitos,superconductores,semiconductores,plasma y algunos conductores no metálicos como grafito,y polímeros conductores. 
+
+El cobre tiene una alta conductividad eléctrica y es el estándar internacional con el que se comparan todos los demás conductores eléctricos
+
+Materiales conductores 
+
+-cobre
+-agua
+-metal
+-oro
+-acero
+-bronce
+-mercurio
+-niquel
+-platino
+-latón
+-aluminio
+-plomo 
+
+Materiales aislantes 
+  
+
+Los materiales aislantes son aquellos que tienen gran resistencia al paso de la corriente eléctrica. Su finalidad es funcionar como mediadores entre los conductores eléctricos para evitar cortos circuitos, y en ciertas ocasiones resguardar a una persona de sufrir una descarga 
+
+
+-El vidrio.
+-El papel.
+-El teflón.
+-La madera.
+-La cerámica.
+-La goma (caucho)
+-cilicona
+-el plástico
+-el aceite 
+-polimeoros
+-corcho 
+
+         Actividad 
+
+
+Conductores 
+
+Para entender por qué ciertos materiales como el cobre, el agua (en ciertas condiciones), la plata, el metal en general, y el oro son considerados conductores eléctricos, es importante analizar sus características y propiedades relacionadas con la conductividad eléctrica.
+
+### Conductividad Eléctrica
+
+La conductividad eléctrica es la capacidad de un material para permitir el flujo de carga eléctrica (electrones o iones). Los conductores eléctricos son materiales que tienen una alta conductividad, lo que significa que permiten que las cargas eléctricas se muevan libremente a través de ellos. Esta propiedad es fundamental en muchos dispositivos eléctricos y electrónicos.
+
+### 1. **Cobre (Cu)**
+
+**Definición:** El cobre es un metal de transición de color rojizo conocido por su excelente conductividad eléctrica y térmica.
+
+**Características:**
+- **Alta conductividad:** El cobre es uno de los mejores conductores eléctricos debido a su estructura atómica, que permite que los electrones se muevan fácilmente a través del material.
+- **Ductilidad y maleabilidad:** El cobre es fácil de moldear y estirar en hilos delgados, lo que lo hace ideal para cables eléctricos.
+- **Resistencia a la corrosión:** Aunque el cobre puede corroerse en ciertos ambientes, tiene una resistencia general a la corrosión, lo que prolonga su vida útil en aplicaciones eléctricas.
+
+**Función:** El cobre se utiliza ampliamente en cables eléctricos, alambres de conexiones y componentes electrónicos debido a su capacidad para conducir electricidad con poca resistencia.
+
+### 2. **Agua (H₂O)**
+
+**Definición:** El agua es una molécula compuesta por dos átomos de hidrógeno y uno de oxígeno. En su forma pura (agua destilada), no es un buen conductor de electricidad.
+
+**Características:**
+- **Conductividad variable:** El agua pura es un mal conductor de electricidad, pero cuando contiene impurezas como sales, ácidos o bases, se convierte en un buen conductor debido a la presencia de iones libres.
+- **Presencia de iones:** En el agua del grifo o en agua natural, los iones (como sodio, cloruro, calcio, etc.) permiten la conductividad eléctrica.
+
+**Función:** En la naturaleza, el agua conduce electricidad debido a los minerales disueltos. En aplicaciones prácticas, el agua puede ser utilizada en procesos industriales que requieren conductividad, como la electroplatinación.
+
+### 3. **Plata (Ag)**
+
+**Definición:** La plata es un metal precioso con el número atómico 47, conocido por ser el mejor conductor eléctrico entre todos los metales.
+
+**Características:**
+- **Máxima conductividad eléctrica:** La plata tiene la más alta conductividad eléctrica y térmica de todos los metales, incluso más que el cobre.
+- **Resistencia a la oxidación:** No se oxida fácilmente, lo que ayuda a mantener su conductividad con el tiempo.
+- **Costo elevado:** Debido a su costo más alto, la plata se utiliza solo en aplicaciones donde se requiere la mejor conductividad posible y el costo es justificado.
+
+**Función:** Se utiliza en contactos eléctricos, soldaduras, y en ciertas aplicaciones electrónicas de alta gama.
+
+### 4. **Metal (en general)**
+
+**Definición:** Los metales son elementos químicos que tienen la capacidad de conducir electricidad y calor. La mayoría de los metales tienen una estructura cristalina que permite el movimiento de electrones libres.
+
+**Características:**
+- **Presencia de electrones libres:** Los metales tienen electrones de valencia que no están fuertemente ligados a los núcleos atómicos, permitiendo que estos se muevan libremente y conduzcan electricidad.
+- **Maleabilidad y ductilidad:** Pueden ser moldeados en diferentes formas sin romperse.
+- **Brillo metálico:** La mayoría de los metales tienen una apariencia brillante y reflectante.
+
+**Función:** Los metales se utilizan en una amplia gama de aplicaciones eléctricas y electrónicas debido a su alta conductividad y disponibilidad.
+
+### 5. **Oro (Au)**
+
+**Definición:** El oro es un metal precioso con número atómico 79, conocido por su resistencia a la corrosión y su excelente conductividad eléctrica.
+
+**Características:**
+- **Buena conductividad:** Aunque no es tan conductivo como la plata, el oro sigue siendo un excelente conductor de electricidad.
+- **Resistencia a la corrosión y oxidación:** El oro no se oxida ni se corroe fácilmente, lo que lo hace ideal para aplicaciones donde la fiabilidad es crítica.
+- **Alta ductilidad:** Puede ser estirado en alambres extremadamente finos.
+
+**Función:** El oro se utiliza principalmente en contactos eléctricos y conectores en dispositivos electrónicos de alta gama, donde se requiere fiabilidad y resistencia a la corrosión.
+
+### Resumen
+
+Los materiales mencionados son considerados conductores eléctricos por su capacidad para permitir el movimiento de cargas eléctricas a través de ellos. Esto se debe principalmente a la presencia de electrones libres en los metales y a la disolución de iones en el caso del agua. Estos materiales se utilizan en diversas aplicaciones, desde cables eléctricos hasta componentes electrónicos, debido a sus propiedades únicas como la conductividad, la resistencia a la corrosión, y la facilidad de manipulación.
+
+
+Aislantes
+
+Los materiales como la madera, el plástico, el caucho, la silicona y el vidrio son considerados **aislantes eléctricos** porque tienen una muy baja conductividad eléctrica. Esto significa que no permiten el paso libre de carga eléctrica a través de ellos. A continuación, se presenta una explicación detallada sobre por qué estos materiales son considerados aislantes, así como sus características y funciones.
+
+### Aislantes Eléctricos
+
+Un aislante eléctrico es un material que restringe el flujo de corriente eléctrica. Esto se debe a que los electrones en los átomos de los aislantes están firmemente ligados a sus núcleos, y no hay electrones libres o móviles para conducir la electricidad. Los aislantes son esenciales en la seguridad eléctrica, ya que previenen descargas eléctricas y cortocircuitos.
+
+### 1. **Madera**
+
+**Definición:** La madera es un material natural compuesto principalmente de celulosa, hemicelulosa y lignina. En condiciones secas, actúa como un buen aislante eléctrico.
+
+**Características:**
+- **Baja conductividad:** En su estado seco, la madera tiene una baja conductividad eléctrica porque sus moléculas no tienen electrones libres que puedan moverse para conducir electricidad.
+- **Propiedad higroscópica:** Puede absorber agua del ambiente, lo que podría afectar su capacidad de aislamiento. La madera mojada es un mal aislante debido a la presencia de agua que puede contener iones conductores.
+- **Resistencia térmica:** También es un buen aislante térmico.
+
+**Función:** La madera se utiliza en estructuras que requieren aislamiento eléctrico en entornos secos y como material de construcción en general. También se utiliza en herramientas manuales que pueden entrar en contacto con electricidad para prevenir choques eléctricos.
+
+### 2. **Plástico**
+
+**Definición:** El plástico es un polímero sintético hecho de largas cadenas de moléculas de carbono e hidrógeno (y otros elementos). Es uno de los materiales más utilizados como aislante eléctrico.
+
+**Características:**
+- **Alta resistencia eléctrica:** Los plásticos tienen una estructura molecular que no permite el movimiento de electrones libres, lo que los hace excelentes aislantes eléctricos.
+- **Durabilidad:** Son resistentes al desgaste, la corrosión y muchos productos químicos, lo que los hace adecuados para aplicaciones en exteriores e industriales.
+- **Versatilidad:** Pueden ser moldeados en casi cualquier forma, lo que permite una amplia gama de aplicaciones.
+
+**Función:** Los plásticos se utilizan para revestimientos de cables eléctricos, carcasas de dispositivos electrónicos, interruptores, enchufes y otras aplicaciones donde se requiere aislamiento eléctrico.
+
+### 3. **Caucho**
+
+**Definición:** El caucho es un polímero elástico natural o sintético que tiene propiedades aislantes debido a su estructura molecular.
+
+**Características:**
+- **Elasticidad:** Es altamente elástico y puede estirarse sin romperse, lo que lo hace ideal para aplicaciones donde se requiere flexibilidad y aislamiento.
+- **Baja conductividad:** Como la mayoría de los polímeros, el caucho no tiene electrones libres, lo que lo convierte en un buen aislante eléctrico.
+- **Resistencia a la abrasión y a los productos químicos:** El caucho es resistente a muchos productos químicos y al desgaste, lo que aumenta su durabilidad.
+
+**Función:** El caucho se utiliza en guantes aislantes, revestimientos de cables eléctricos, tapetes de seguridad eléctrica, y otros productos donde se necesita proteger contra choques eléctricos.
+
+### 4. **Silicona**
+
+**Definición:** La silicona es un polímero sintético basado en el silicio, oxígeno, carbono e hidrógeno, conocido por sus propiedades elásticas y resistencia a altas temperaturas.
+
+**Características:**
+- **Estabilidad térmica:** La silicona mantiene sus propiedades aislantes a altas y bajas temperaturas.
+- **Resistencia a la humedad y productos químicos:** Es resistente a la degradación por agua y muchos productos químicos, lo que la hace ideal para aplicaciones en entornos húmedos o expuestos.
+- **Flexibilidad:** Es altamente flexible y puede ser moldeada en diversas formas.
+
+**Función:** La silicona se utiliza en recubrimientos de cables, conectores, aislantes térmicos y eléctricos, y en aplicaciones médicas debido a su biocompatibilidad y resistencia al calor.
+
+### 5. **Vidrio**
+
+**Definición:** El vidrio es un material sólido y amorfo compuesto principalmente de sílice (dióxido de silicio) y otros óxidos. 
+
+**Características:**
+- **Alta resistividad eléctrica:** El vidrio no tiene electrones libres, lo que lo convierte en un excelente aislante eléctrico.
+- **Transparencia óptica:** Aunque es un buen aislante eléctrico, el vidrio es transparente a la luz visible, lo que lo hace ideal para aplicaciones que requieren aislamiento eléctrico y transparencia óptica.
+- **Resistencia a la corrosión:** No se corroe fácilmente y puede soportar una amplia gama de condiciones ambientales.
+
+**Función:** El vidrio se utiliza en aisladores eléctricos de alta tensión, tubos de vacío, pantallas de dispositivos electrónicos, y en aplicaciones arquitectónicas que requieren aislamiento eléctrico y térmico.
+
+### Resumen
+
+La madera, el plástico, el caucho, la silicona y el vidrio son materiales aislantes debido a su estructura molecular, que no permite el movimiento libre de electrones. Estas propiedades los hacen ideales para aplicaciones donde se necesita evitar el paso de electricidad, proteger contra descargas eléctricas, y proporcionar seguridad eléctrica en una variedad de entornos y condiciones.
