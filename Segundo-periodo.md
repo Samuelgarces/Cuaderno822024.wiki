@@ -468,3 +468,16 @@ Un aislante eléctrico es un material que restringe el flujo de corriente eléct
 ### Resumen
 
 La madera, el plástico, el caucho, la silicona y el vidrio son materiales aislantes debido a su estructura molecular, que no permite el movimiento libre de electrones. Estas propiedades los hacen ideales para aplicaciones donde se necesita evitar el paso de electricidad, proteger contra descargas eléctricas, y proporcionar seguridad eléctrica en una variedad de entornos y condiciones.
+
+
+La energía eléctrica o electricidad 
+
+     ACTIVIDAD 
+
+1: Como se produce energía 
+
+2:que es un transformador 
+
+3: que son los circuitos eléctricos 
+
+4: cuales son  las principales medididas de un circuito eléctrico 
