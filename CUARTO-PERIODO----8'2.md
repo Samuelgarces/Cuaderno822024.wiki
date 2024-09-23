@@ -33,5 +33,17 @@
  En electrónica un circuito eléctrico se define como una trayectoria o camino completo y cerrado a travez del cual puede circular una corriente eléctrica, un circuito  simple consta de una fuente de corriente,conductores y una carga. En término circuito puede utilizarse en sentido general para referirse a cualquier camino fijo por el cual pueda circular electricidad,datos o una señal
 
      
-![17271146133008104545164514354896](https://github.com/user-attachments/assets/1e7d0abd-a540-4ebd-ba51-928e6884b62e)
+![17271146133008104545164514354896](https://github.com/user-attachments/assets/1e7d0abd-a540-4ebd-ba51-928e6884b62e
+
+-circuito en serie 
+
+Un circuito en serie es la misma corriente que pasa por todos lo componentes conectados en línea de un extremo a otro. Esto facilita la detención de un fallo o roctura en cualquiera de los componentes. En un circuito en serie si falla un componente todo el circuito deja de funcionar.  
+
+
+Los circuitos en series utilizan en bombillas,linternas,calentadores de agua,y otros artículos de uso cotidiano. 
+
+
+-circuitos en paralelo 
+
+Un circuito en paralelo son dos o más componentes que están conectados uno al lado del otro y la corriente de divide entre  ellos. Este tipo de circuitos permite caminos separados con resistencias diferentes y cada componente puede aislarse del resto. Si un componente falla en un circuito en paralelo no afecta el funcionamiento de los demás componentes del circuito
  
