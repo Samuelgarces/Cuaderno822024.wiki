@@ -49,4 +49,12 @@ Un circuito en paralelo son dos o más componentes que están conectados uno al 
 
 ![17271158224697566904313852322266](https://github.com/user-attachments/assets/0e44d7ac-3180-48c4-8c10-07b79cd7744f)
 
- 
+   Consulta 
+
+1- Que es corriente en un circuito electrónico 
+
+2-Que es resistencia en un circuito electrónico 
+
+3-Que es voltaje en un circuito eléctrico 
+
+4-Consultar la ley de ohm
