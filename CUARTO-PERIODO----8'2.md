@@ -46,4 +46,7 @@ Los circuitos en series utilizan en bombillas,linternas,calentadores de agua,y o
 -circuitos en paralelo 
 
 Un circuito en paralelo son dos o más componentes que están conectados uno al lado del otro y la corriente de divide entre  ellos. Este tipo de circuitos permite caminos separados con resistencias diferentes y cada componente puede aislarse del resto. Si un componente falla en un circuito en paralelo no afecta el funcionamiento de los demás componentes del circuito
+
+![17271158224697566904313852322266](https://github.com/user-attachments/assets/0e44d7ac-3180-48c4-8c10-07b79cd7744f)
+
  
