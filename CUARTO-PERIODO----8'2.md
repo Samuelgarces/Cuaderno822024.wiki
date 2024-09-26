@@ -197,3 +197,22 @@ Esto significa que la corriente que pasa por el circuito será de 2 amperios.
 
 La Ley de Ohm es fundamental para el diseño y análisis de circuitos eléctricos y electrónicos, ya que permite calcular cómo se comportarán los elementos de un circuito cuando se aplican diferentes voltajes o corrientes.
 
+     
+        26 de septiembre de 2024
+
+
+Resistencia= ohmios(¤)
+
+Voltaje= voltios (v)
+
+Corriente=amperios (I)
+  
+Amperios(AMP)
+  
+
+
+50v÷0.5= 100¤
+
+
+
+
